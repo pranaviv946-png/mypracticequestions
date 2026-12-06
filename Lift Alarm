@@ -1,0 +1,16 @@
+c = int(input())
+n = int(input())
+ws = list(map(int,input().split()))
+total = 0
+count = 0
+for w in ws:
+    if total + w <= c:
+        total += w
+        count += 1
+    else:
+        break
+if count == n:
+    print("all in",total)
+else:
+    print(total,"waiting",n - count)
+    
